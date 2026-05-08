@@ -1,0 +1,129 @@
+:root {
+  /* Backgrounds */
+  --bg-app:            #f0f2f5;
+  --bg-sidebar:        #ffffff;
+  --bg-sidebar-header: #f0f2f5;
+  /* WhatsApp-like wallpaper (subtle repeating pattern) */
+  --bg-chat: radial-gradient(circle at 1px 1px, rgba(0,0,0,0.06) 1px, transparent 0) 0 0 / 18px 18px,
+              radial-gradient(circle at 8px 8px, rgba(0,0,0,0.04) 1px, transparent 0) 0 0 / 18px 18px,
+              linear-gradient(180deg, #efeae2 0%, #e9f0ee 100%);
+
+  --bg-input-bar:      #f0f2f5;
+  --bg-message-out:    #d9fdd3;
+  --bg-message-in:     #ffffff;
+  --bg-search:         #f0f2f5;
+  --bg-hover:          #f5f6f6;
+  --bg-active:         #ebebeb;
+  --bg-panel:          #ffffff;
+
+  /* Text */
+  --text-primary:      #111b21;
+  --text-secondary:    #667781;
+  --text-muted:        #8696a0;
+
+  /* Accent */
+  --accent:            #00a884;
+  --accent-dark:       #008f72;
+  --accent-light:      #d9fdd3;
+
+  /* Borders */
+  --border:            #e9edef;
+
+  /* Badge */
+  --badge-bg:          #00a884;
+  --badge-text:        #ffffff;
+
+  /* Online dot */
+  --online:            #25d366;
+  --offline:           #8696a0;
+
+  /* Ticks */
+  --tick-read:         #53bdeb;
+  --tick-default:      #8696a0;
+
+  /* Shadows */
+  --shadow-sm:         0 1px 3px rgba(0,0,0,0.1);
+  --shadow-md:         0 2px 8px rgba(0,0,0,0.15);
+
+  /* Spacing scale */
+  --space-xs:  4px;
+  --space-sm:  8px;
+  --space-md:  16px;
+  --space-lg:  24px;
+  --space-xl:  32px;
+
+  /* Font */
+  --font:      'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --font-size-sm:   13px;
+  --font-size-base: 15px;
+  --font-size-lg:   17px;
+
+  /* Border radius */
+  --radius-sm:  6px;
+  --radius-md:  8px;
+  --radius-lg:  20px;
+  --radius-pill: 50px;
+  --radius-circle: 50%;
+
+  /* Transitions */
+  --transition: all 0.2s ease;
+}
+
+[data-theme="dark"] {
+  --bg-app:            #111b21;
+  --bg-sidebar:        #111b21;
+  --bg-sidebar-header: #202c33;
+  /* WhatsApp-like wallpaper (dark) */
+  --bg-chat: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.06) 1px, transparent 0) 0 0 / 18px 18px,
+             radial-gradient(circle at 8px 8px, rgba(255,255,255,0.03) 1px, transparent 0) 0 0 / 18px 18px,
+             linear-gradient(180deg, #0b141a 0%, #111b21 100%);
+
+  --bg-input-bar:      #202c33;
+  --bg-message-out:    #005c4b;
+  --bg-message-in:     #202c33;
+  --bg-search:         #2a3942;
+  --bg-hover:          #2a3942;
+  --bg-active:         #2a3942;
+  --bg-panel:          #202c33;
+  --text-primary:      #e9edef;
+  --text-secondary:    #8696a0;
+  --text-muted:        #667781;
+  --border:            #2a3942;
+}
+
+/* Global resets */
+*, *::before, *::after { 
+  box-sizing: border-box; 
+  margin: 0; 
+  padding: 0; 
+}
+
+html, body, #app { 
+  height: 100%; 
+  width: 100%; 
+  overflow: hidden; 
+}
+
+body { 
+  font-family: var(--font); 
+  font-size: var(--font-size-base); 
+  background: var(--bg-app); 
+  color: var(--text-primary); 
+}
+
+button { 
+  cursor: pointer; 
+  border: none; 
+  background: none; 
+}
+
+input { 
+  outline: none; 
+  border: none; 
+  background: none; 
+}
+
+a { 
+  text-decoration: none; 
+  color: inherit; 
+}
